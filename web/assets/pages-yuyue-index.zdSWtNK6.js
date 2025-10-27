@@ -1,0 +1,1 @@
+import{c as e,o,i as r}from"./index-Dsbu4Fer.js";import{_ as s}from"./_plugin-vue_export-helper.BCo6x5W8.js";const t=s({data:()=>({}),methods:{}},[["render",function(s,t,a,n,i,c){const d=r;return o(),e(d,{class:"container"})}]]);export{t as default};
